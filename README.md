@@ -16,6 +16,8 @@ Do wyboru są trzy poziomy:
 - średni: także funkcje poboczne
 - trudny: także dominanty wtrącone
 
+Nuty w miejscach z pytaniami można też ukryć i podpisywać funkcje tylko na słuch. Pierwszy akord jest wtedy podany.
+
 Trzeba znać nazwy funkcji i umieć czytać nuty. Najwygodniej korzystać z komputera i słuchawek, na telefonie mieści się tylko jeden lub dwa takty w rzędzie.
 
 ## Badanie
