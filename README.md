@@ -4,7 +4,7 @@ Aplikacja do ćwiczenia funkcji harmonicznych na fragmentach prawdziwych utworó
 
 Można ją otworzyć tutaj: https://gosia4.github.io/harmonia/
 
-W szkole muzycznej funkcje ćwiczyliśmy głównie na fortepianie, na przykładach napisanych specjalnie na lekcję. Tutaj są utwory m.in. Bacha, Haydna, Mozarta i Schumanna, w różnych składach: od duetu po chór z orkiestrą.
+W szkole muzycznej funkcje ćwiczyliśmy głównie na fortepianie, na przykładach napisanych specjalnie na lekcję. Tutaj są utwory m.in. Bacha, Mozarta, Schuberta i Czajkowskiego, w różnych składach: od duetu po chór z orkiestrą.
 
 ## Jak to działa
 
@@ -30,7 +30,7 @@ Wszystko jest w jednym pliku `index.html`. Można go też pobrać i otworzyć w 
 
 ## Źródła
 
-Nuty: Mutopia Project, music21, MuseData.
+Nuty: Mutopia Project, music21, MuseData, OpenScore.
 
 Dźwięki: FluidR3 GM (Frank Wen) z [midi-js-soundfonts](https://github.com/gleitz/midi-js-soundfonts), licencja [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
